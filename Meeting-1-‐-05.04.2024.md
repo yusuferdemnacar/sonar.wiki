@@ -1,5 +1,3 @@
-# Meeting 1 - 05.04.2024
-
 ## Discussion
 
 ### Possible research questions:
