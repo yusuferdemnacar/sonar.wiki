@@ -1,4 +1,5 @@
 * [Semantic Scholar - Identifying Meaningful Citations](https://www.semanticscholar.org/paper/Identifying-Meaningful-Citations-Valenzuela-Escarcega-Ha/1c7be3fc28296a97607d426f9168ad4836407e4b)
+   * [Notes](https://github.com/yusuferdemnacar/sonar/wiki/Semantic-Scholar-%E2%80%90-Identifying-Meaningful-Citations)
 * [Ranking scientific articles based on bibliometric networks with a weighting scheme](https://www.sciencedirect.com/science/article/abs/pii/S1751157718302396) 
    * [Notes]()
    * They design a weighting scheme that considers and integrates citation relevance and author contribution in bibliometric networks.
