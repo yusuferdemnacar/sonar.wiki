@@ -9,7 +9,7 @@
 
 ## TODO
 
-- [ ] Create cord-19 dataset documentation.
+- [x] Create cord-19 dataset documentation.
 - [ ] ~~Determine the correct format of nodes and edges and drop the rest.~~
 - [ ] Create subgraphs.
 - [ ] Look for papers involving info flow in social networks.
