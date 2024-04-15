@@ -23,3 +23,7 @@ solutions](https://www.semanticscholar.org/paper/Scholarly-impact-assessment%3A-
    * [Notes]()
    * By ignoring important higher-order relationships in citation networks, the impact of scientific collaboration is quantified by relying on first-order relationships, which leads to indistinguishable self-citations
    * To address these shortcomings, we propose a Motif-based Scientific Collaboration Impact Rank framework, named as MSCIRank, which leverages the triangular motifs from the reconstructed collaboration-citation networks and integrates the first-order and higher-order relationships in the [PageRank algorithm](https://www.sciencedirect.com/topics/computer-science/pagerank-algorithm) to quantify the impact of scientific collaboration and scholarly papers
+
+1. [Scholarly impact assessment: a survey of citation weighting
+solutions](https://link.springer.com/article/10.1007/s11192-018-2973-6)
+   * [Notes](https://github.com/yusuferdemnacar/sonar/wiki/Scholarly-impact-assessment:-a-survey-of-citation-weighting-solutions)
