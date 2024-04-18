@@ -30,3 +30,6 @@ solutions](https://link.springer.com/article/10.1007/s11192-018-2973-6)
 
 1. [On the edges’ PageRank and line graphs](https://pubmed.ncbi.nlm.nih.gov/30070492/)
    * [Notes]()
+   * In the work:"V. Chapela, R. Criado, S. Moral, and M. Romance, Intentional Risk
+Management through Complex Networks Analysis (Springer Briefs in
+Optimization, 2015)." they show PR of edges and PR of line-graph approaches, but did not say anything about their equivalence. So consider this work also.
