@@ -27,3 +27,6 @@ solutions](https://www.semanticscholar.org/paper/Scholarly-impact-assessment%3A-
 1. [Scholarly impact assessment: a survey of citation weighting
 solutions](https://link.springer.com/article/10.1007/s11192-018-2973-6)
    * [Notes](https://github.com/yusuferdemnacar/sonar/wiki/Scholarly-impact-assessment:-a-survey-of-citation-weighting-solutions)
+
+1. [On the edges’ PageRank and line graphs](https://pubmed.ncbi.nlm.nih.gov/30070492/)
+   * [Notes]()
