@@ -33,3 +33,7 @@ solutions](https://link.springer.com/article/10.1007/s11192-018-2973-6)
    * In the work:"V. Chapela, R. Criado, S. Moral, and M. Romance, Intentional Risk
 Management through Complex Networks Analysis (Springer Briefs in
 Optimization, 2015)." they show PR of edges and PR of line-graph approaches, but did not say anything about their equivalence. So consider this work also.
+
+1. [Ranking scientific articles based on bibliometric networks
+with a weighting scheme](https://www.sciencedirect.com/science/article/pii/S1751157718302396?via%3Dihub)
+ * [Notes]()
